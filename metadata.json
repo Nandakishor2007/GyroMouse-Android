@@ -1,0 +1,6 @@
+{
+  "name": "GyroMouse",
+  "description": "Modern Android 16 VR Air Mouse streaming native hardware gyroscope readings over UDP (x y z\\n) to the GyroMouse Linux receiver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

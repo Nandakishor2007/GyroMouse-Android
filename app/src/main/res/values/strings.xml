@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">GyroMouse</string>
+    <string name="app_subtitle">VR Air Mouse · UDP Telemetry</string>
+
+    <!-- Connection & Endpoint -->
+    <string name="section_connection_target">Connection Target</string>
+    <string name="label_host_ip">Laptop IP Address</string>
+    <string name="hint_host_ip">192.168.10.10</string>
+    <string name="label_udp_port">UDP Port</string>
+    <string name="hint_udp_port">5555</string>
+    <string name="helper_disconnect_to_edit">Disconnect to modify target IP or port</string>
+    <string name="button_connect">Connect</string>
+    <string name="button_connecting">Connecting…</string>
+    <string name="button_disconnect">Disconnect</string>
+    <string name="button_recenter">Recenter</string>
+    <string name="button_recenter_subtitle">Zero drift &amp; center reticle</string>
+
+    <!-- Status Badges -->
+    <string name="status_connected">Streaming</string>
+    <string name="status_connecting">Connecting</string>
+    <string name="status_disconnected">Standby</string>
+    <string name="status_error">Network Error</string>
+    <string name="status_no_gyro">No Gyroscope</string>
+
+    <!-- Validation & Error Messages -->
+    <string name="error_invalid_ip">Enter a valid IPv4 address or hostname</string>
+    <string name="error_invalid_port">Port must be between 1 and 65535</string>
+    <string name="error_no_gyroscope_title">Hardware Gyroscope Unavailable</string>
+    <string name="error_no_gyroscope_body">This device does not expose a native TYPE_GYROSCOPE sensor. GyroMouse requires physical gyroscope hardware and will not simulate readings.</string>
+    <string name="banner_background_disconnected">Streaming paused and sensor released when app moved to background.</string>
+    <string name="banner_recentered">Gyroscope zero-bias calibrated and reticle recentered.</string>
+    <string name="error_host_resolution">Unable to resolve target host. Check IP address and local Wi-Fi.</string>
+    <string name="error_udp_send_failed">UDP transmission error: check network connection and firewall on port %1$d.</string>
+
+    <!-- Live Scope & Telemetry -->
+    <string name="section_spatial_scope">Spatial Gyroscope Scope</string>
+    <string name="section_live_gyro">Live Gyroscope Telemetry</string>
+    <string name="unit_rad_per_sec">rad/s</string>
+    <string name="axis_x_label">X · Pitch / Yaw</string>
+    <string name="axis_y_label">Y · Yaw / Pitch</string>
+    <string name="axis_z_label">Z · Roll / Pan</string>
+    <string name="bias_calibrated_label">Zero-bias offset active</string>
+    <string name="bias_default_label">Raw hardware origin</string>
+    <string name="button_clear_bias">Clear Bias</string>
+
+    <!-- Transmission Stats -->
+    <string name="section_transmission_stats">UDP Packet Telemetry</string>
+    <string name="stat_packets_sent">Packets Sent</string>
+    <string name="stat_send_rate">Tx Rate</string>
+    <string name="stat_packet_errors">Tx Errors</string>
+    <string name="stat_uptime">Session</string>
+    <string name="label_udp_frame">Last UDP Datagram (x y z\\n)</string>
+    <string name="placeholder_no_frame">0.000000 0.000000 0.000000</string>
+    <string name="unit_pkt_per_sec">%1$d pkt/s</string>
+
+    <!-- Sensitivity & Calibration -->
+    <string name="section_sensitivity">Sensitivity &amp; Axis Mapping</string>
+    <string name="label_horizontal_sensitivity">Horizontal Sensitivity</string>
+    <string name="label_vertical_sensitivity">Vertical Sensitivity</string>
+    <string name="button_reset_sensitivity">Reset 1.0×</string>
+    <string name="label_axis_mapping">Mount Orientation</string>
+    <string name="mode_vr_landscape">VR Headset</string>
+    <string name="mode_handheld_portrait">Handheld</string>
+    <string name="desc_vr_landscape">Landscape VR mount: Horizontal scales X, Vertical scales Y (PkmX default)</string>
+    <string name="desc_handheld_portrait">Portrait air mouse: Horizontal scales Z &amp; Y, Vertical scales X</string>
+
+    <!-- Protocol Compatibility Info -->
+    <string name="section_protocol_info">PkmX Receiver Protocol</string>
+    <string name="protocol_info_body">Streams raw native TYPE_GYROSCOPE vectors over UDP formatted strictly as \"x y z\\n\" (UTF-8, US decimal point) to match the original PkmX/gyromouse Linux receiver listening on port 5555.</string>
+    <string name="cd_app_logo">GyroMouse logo</string>
+    <string name="cd_status_indicator">Connection status indicator</string>
+    <string name="cd_recenter_icon">Recenter gyroscope</string>
+    <string name="cd_dismiss_banner">Dismiss notification</string>
+    <string name="cd_protocol_toggle">Toggle protocol details</string>
+    <string name="cd_gyro_scope">Live gyroscope spatial tracking visualizer</string>
+</resources>
